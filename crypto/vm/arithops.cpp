@@ -1,3 +1,4 @@
+// Qodo audit trigger: review TVM arithmetic/global_version/gas edge cases for TON bounty.
 /*
     This file is part of TON Blockchain Library.
 
